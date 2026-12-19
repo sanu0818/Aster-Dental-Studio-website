@@ -1,0 +1,144 @@
+/* ==========================================================================
+   Aster Dental Studio — Design tokens
+   Every colour, type size, space, radius and motion value used on the site
+   lives here. Components in main.css reference these tokens only.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Instrument Sans";
+  src: url("../assets/fonts/instrument-sans-variable.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---------- Colour: base ---------- */
+  --color-white: #ffffff;
+  --color-paper: #f4f7fb;          /* pale blue-white surface */
+  --color-mist: #e6eef7;           /* soft blue surface for breakouts */
+  --color-ink: #0c1726;            /* near-black with a blue cast */
+  --color-ink-soft: #46566b;       /* secondary text, 7.2:1 on white */
+  --color-ink-faint: #6b7a8d;      /* captions & meta, 4.6:1 on white */
+  --color-line: #d5dee9;           /* thin dividers */
+  --color-line-strong: #b4c2d3;
+
+  /* ---------- Colour: deep (dark sections) ---------- */
+  --color-deep: #0b1b30;           /* navy for full-bleed dark sections */
+  --color-deep-line: #24384f;
+  --color-on-deep: #f4f7fb;
+  --color-on-deep-soft: #a9bacd;   /* 7.9:1 on deep */
+
+  /* ---------- Colour: accent (the one restrained accent) ---------- */
+  --color-accent: #2355c4;         /* 6.2:1 on white */
+  --color-accent-strong: #193f94;
+  --color-accent-on-deep: #8fb3ff; /* accent tuned for dark backgrounds */
+
+  /* ---------- Semantic colour roles ---------- */
+  --color-bg: var(--color-white);
+  --color-surface: var(--color-paper);
+  --color-text: var(--color-ink);
+  --color-text-soft: var(--color-ink-soft);
+  --color-text-faint: var(--color-ink-faint);
+  --color-border: var(--color-line);
+  --color-focus: var(--color-accent);
+
+  /* ---------- Typography ---------- */
+  --font-sans: "Instrument Sans", "Helvetica Neue", Arial, system-ui, sans-serif;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  /* Fluid type scale: strong hierarchy, few steps */
+  --text-display: clamp(2.75rem, 1.6rem + 5.2vw, 6.25rem);
+  --text-h2: clamp(2.125rem, 1.4rem + 3.2vw, 4rem);
+  --text-h3: clamp(1.375rem, 1.15rem + 0.9vw, 1.875rem);
+  --text-number: clamp(2.5rem, 1.8rem + 2.8vw, 4.25rem);
+  --text-quote: clamp(1.5rem, 1.1rem + 1.8vw, 2.625rem);
+  --text-lead: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
+  --text-body: 1.0625rem;
+  --text-small: 0.9375rem;
+  --text-micro: 0.8125rem;
+  --text-unit: 0.45em;             /* small "+" / "min" beside big numbers */
+  --text-unit-raise: 0.9em;
+
+  --leading-tight: 1.02;
+  --leading-snug: 1.18;
+  --leading-normal: 1.55;
+  --leading-relaxed: 1.7;
+
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.025em;
+  --tracking-normal: 0;
+  --tracking-label: 0.12em;
+
+  /* ---------- Spacing (4px base) ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+  --space-11: 11rem;
+
+  /* Section rhythm (fluid, generous whitespace) */
+  --section-pad: clamp(5rem, 3rem + 9vw, 11rem);
+  --section-pad-tight: clamp(3.5rem, 2.5rem + 4vw, 6rem);
+
+  /* ---------- Layout ---------- */
+  --container-max: 90rem;          /* 1440px */
+  --container-narrow: 46rem;
+  --gutter: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --grid-gap: clamp(1rem, 0.5rem + 1.6vw, 2rem);
+  --header-height: 4.5rem;
+  --header-height-mobile: 4rem;
+
+  /* Reading measures (max line lengths) */
+  --measure-xs: 15rem;
+  --measure-sm: 22rem;
+  --measure-md: 28rem;
+  --measure-lg: 32rem;
+  --measure-xl: 36rem;
+
+  /* Component sizes */
+  --band-height: clamp(18rem, 48vw, 40rem);
+  --slide-width: 56rem;
+  --slide-width-mobile: 86%;
+
+  /* ---------- Borders & radii (flat, nearly square) ---------- */
+  --border-hairline: 1px;
+  --border-strong: 1.5px;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+
+  /* ---------- Shadows: none, by design ---------- */
+  --shadow-none: none;
+
+  /* ---------- Icons ---------- */
+  --icon-sm: 1rem;
+  --icon-md: 1.25rem;
+  --icon-lg: 1.5rem;
+
+  /* ---------- Motion ---------- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 320ms;
+  --duration-slow: 900ms;
+  --reveal-distance: 1.5rem;
+
+  /* ---------- Opacity ---------- */
+  --opacity-muted: 0.28;
+  --opacity-disabled: 0.3;
+
+  /* ---------- Layers ---------- */
+  --z-base: 1;
+  --z-raised: 10;
+  --z-header: 100;
+  --z-overlay: 200;
+}
