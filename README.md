@@ -13,14 +13,15 @@ Built with plain **HTML**, **CSS** and **JavaScript**. There are no frameworks, 
 </p>
 
 <p align="center">
-  <img src="screenshots/desktop-prices.jpg" width="49%" alt="Desktop: services and prices list in Sri Lankan rupees" />
-  <img src="screenshots/desktop-reviews.jpg" width="49%" alt="Desktop: patient reviews on a navy background with a 4.9 rating" />
+  <img src="screenshots/desktop-prices.jpg" width="32.5%" alt="Desktop: services and prices list in Sri Lankan rupees" />
+  <img src="screenshots/desktop-reviews.jpg" width="32.5%" alt="Desktop: patient reviews on a navy background with a 4.9 rating" />
+  <img src="screenshots/desktop-visit.jpg" width="32.5%" alt="Desktop: address, opening hours with a live open or closed status, and contact details" />
 </p>
 
 <p align="center">
-  <img src="screenshots/desktop-visit.jpg" width="49%" alt="Desktop: address, opening hours with a live open or closed status, and contact details" />
-  <img src="screenshots/mobile-hero.jpg" width="24%" alt="Mobile: hero section" />
-  <img src="screenshots/mobile-faq.jpg" width="24%" alt="Mobile: an opened FAQ answer and the sticky WhatsApp button" />
+  <img src="screenshots/mobile-hero.jpg" width="26%" alt="Mobile: hero section" />
+  &nbsp;&nbsp;
+  <img src="screenshots/mobile-faq.jpg" width="26%" alt="Mobile: an opened FAQ answer and the sticky WhatsApp button" />
 </p>
 
 ## Features
